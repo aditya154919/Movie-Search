@@ -5,6 +5,7 @@ function App() {
   return (
     <div className='bg-gray-900'>
         <Movie />
+        <p>Hello</p>
     </div>
   );
 }
